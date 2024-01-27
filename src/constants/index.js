@@ -25,30 +25,30 @@ export const shoes = [
 
 //Basic array of objects containing the value and the label properties
 export const statistics = [
-    { value: '1k+', label: 'Brands' },
-    { value: '500+', label: 'Shops' },
-    { value: '250k+', label: 'Customers' },
+    { value: '1k+', label: 'Brand Partners' },
+    { value: '500+', label: 'Store Locations' },
+    { value: '250k+', label: 'Happy Customers' },
 ];
 
 export const products = [
     {
         imgURL: shoe4,
-        name: "Nike Air Jordan-01",
+        name: "Nike Air Jordan Classic",
         price: "$200.20",
     },
     {
         imgURL: shoe5,
-        name: "Nike Air Jordan-10",
+        name: "Nike Air Jordan Premium",
         price: "$210.20",
     },
     {
         imgURL: shoe6,
-        name: "Nike Air Jordan-100",
+        name: "Nike Air Jordan Elite",
         price: "$220.20",
     },
     {
         imgURL: shoe7,
-        name: "Nike Air Jordan-001",
+        name: "Nike Air Jordan Signature",
         price: "$230.20",
     },
 ];
@@ -56,18 +56,18 @@ export const products = [
 export const services = [
     {
         imgURL: truckFast,
-        label: "Free shipping",
-        subtext: "Enjoy seamless shopping with our complimentary shipping service."
+        label: "Complimentary Shipping",
+        subtext: "Enjoy hassle-free shopping with our free shipping on all orders."
     },
     {
         imgURL: shieldTick,
-        label: "Secure Payment",
-        subtext: "Experience worry-free transactions with our secure payment options."
+        label: "Protected Payments",
+        subtext: "Shop with confidence using our advanced secure payment systems."
     },
     {
         imgURL: support,
-        label: "Love to help you",
-        subtext: "Our dedicated team is here to assist you every step of the way."
+        label: "24/7 Customer Support",
+        subtext: "Our expert team is ready to help you whenever you need assistance."
     },
 ];
 
@@ -76,44 +76,44 @@ export const reviews = [
         imgURL: customer1,
         customerName: 'Morich Brown',
         rating: 4.5,
-        feedback: "The attention to detail and the quality of the product exceeded my expectations. Highly recommended!"
+        feedback: "Outstanding craftsmanship and exceptional quality that went beyond what I anticipated. Absolutely worth recommending to others!"
     },
     {
         imgURL: customer2,
         customerName: 'Lota Mongeskar',
         rating: 4.5,
-        feedback: "The product not only met but exceeded my expectations. I'll definitely be a returning customer!"
+        feedback: "These shoes surpassed all my expectations in both comfort and style. I'm already planning my next purchase!"
     }
 ];
 
 
 export const footerLinks = [
     {
-        title: "Products",
+        title: "Collections",
         links: [
-            { name: "Air Force 1", link: "/" },
-            { name: "Air Max 1", link: "/" },
-            { name: "Air Jordan 1", link: "/" },
-            { name: "Air Force 2", link: "/" },
-            { name: "Nike Waffle Racer", link: "/" },
-            { name: "Nike Cortez", link: "/" },
+            { name: "Air Force Series", link: "/" },
+            { name: "Air Max Collection", link: "/" },
+            { name: "Jordan Series", link: "/" },
+            { name: "Running Shoes", link: "/" },
+            { name: "Basketball Shoes", link: "/" },
+            { name: "Lifestyle Footwear", link: "/" },
         ],
     },
     {
-        title: "Help",
+        title: "Support",
         links: [
-            { name: "About us", link: "/" },
-            { name: "FAQs", link: "/" },
-            { name: "How it works", link: "/" },
-            { name: "Privacy policy", link: "/" },
-            { name: "Payment policy", link: "/" },
+            { name: "About Us", link: "/" },
+            { name: "Frequently Asked Questions", link: "/" },
+            { name: "Shipping Information", link: "/" },
+            { name: "Privacy Policy", link: "/" },
+            { name: "Return Policy", link: "/" },
         ],
     },
     {
-        title: "Get in touch",
+        title: "Contact Us",
         links: [
-            { name: "customer@nike.com", link: "mailto:customer@nike.com" },
-            { name: "+92554862354", link: "tel:+92554862354" },
+            { name: "support@nike.com", link: "mailto:support@nike.com" },
+            { name: "+1 (555) 486-2354", link: "tel:+15554862354" },
         ],
     },
 ];

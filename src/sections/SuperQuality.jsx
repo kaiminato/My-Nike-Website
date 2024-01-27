@@ -9,27 +9,27 @@ const SuperQuality = () => {
     >
       <div className='flex flex-1 flex-col'>
         <h2 className='font-palanquin capitalize text-4xl lg:max-w-lg font-bold'>
-          We Provide You
-          <span className='text-coral-red'> Super </span>
-          <span className='text-coral-red'>Quality </span> Shoes
+          We Deliver
+          <span className='text-coral-red'> Exceptional </span>
+          <span className='text-coral-red'> Quality </span> Footwear
         </h2>
         <p className='mt-4 lg:max-w-lg info-text'>
-          Ensuring premium comfort and style, our meticulously crafted footwear
-          is designed to elevate your experience, providing you with unmatched
-          quality, innovation, and a touch of elegance.
+          Our premium footwear collection combines superior comfort with contemporary design. 
+          Each pair is carefully crafted to enhance your daily experience, delivering 
+          exceptional quality, innovative features, and refined elegance.
         </p>
         <p className='mt-6 lg:max-w-lg info-text'>
-          Our dedication to detail and excellence ensures your satisfaction
+          We are committed to precision and excellence, guaranteeing your complete satisfaction.
         </p>
         <div className='mt-11'>
-          <Button label='View details' />
+          <Button label='Explore Collection' />
         </div>
       </div>
 
       <div className='flex-1 flex justify-center items-center'>
         <img
           src={shoe8}
-          alt='product detail'
+          alt='Premium quality shoe showcase'
           width={570}
           height={522}
           className='object-contain'
